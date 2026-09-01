@@ -1,27 +1,36 @@
-<img align="left" alt="Brain" width="300" src="http://gifimage.net/wp-content/uploads/2017/10/cerebro-gif-tumblr-3.gif">
-
+<div align="center">
 <img src="https://github.com/vimalverma558/vimalverma558/blob/v2/img/hello.gif" width="20%">
-
-- 📚 I'm Nadhif and i'm Student at IDN Boarding School 
-- 🧠 Currently learning about Front End Developer, Back End Developer, and Fullstack Developer
-- 👩‍💻 Lead as a good person who can make my parents proud and happy
-- 🧪 Looking for opportunities to do what I can, and doing everything I can
-
-<br />
-
-<p align="center"></p>
-<p align="center"><img src="https://img.shields.io/github/followers/alezunanadhif?label=Followers&logo=Github&style=for-the-badge" /> </p>
-<p align="center"><a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=alezunanadhif&row=1&no-frame=true" alt="alezunanadhif" /></a></p>
-
+<div align="center">
 <pre>
-
-                                  (             )           )              )         (         )  (    (     
-                           (      )\ )       ( /(        ( /(   (       ( /(   (     )\ )   ( /(  )\ ) )\ )  
-                           )\    (()/(  (    )\())   (   )\())  )\      )\())  )\   (()/(   )\())(()/((()/(  
-                        ((((_)(   /(_)) )\  ((_)\    )\ ((_)\((((_)(   ((_)\((((_)(  /(_)) ((_)\  /(_))/(_)) 
-                         )\ _ )\ (_))  ((_)  _((_)_ ((_) _((_))\ _ )\   _((_))\ _ )\(_))_   _((_)(_)) (_))_| 
-                         (_)_\(_)| |   | __||_  /| | | || \| |(_)_\(_) | \| |(_)_\(_)|   \ | || ||_ _|| |_   
-                          / _ \  | |__ | _|  / / | |_| || .` | / _ \   | .` | / _ \  | |) || __ | | | | __|  
-                         /_/ \_\ |____||___|/___| \___/ |_|\_|/_/ \_\  |_|\_|/_/ \_\ |___/ |_||_||___||_|    
-                                                                                     
+█████   ██      ███████ ███████ ██    ██ ███    ██  █████  ███    ██  █████  ██████  ██   ██ ██ ███████ 
+██   ██ ██      ██         ███  ██    ██ ████   ██ ██   ██ ████   ██ ██   ██ ██   ██ ██   ██ ██ ██      
+███████ ██      █████     ███   ██    ██ ██ ██  ██ ███████ ██ ██  ██ ███████ ██   ██ ███████ ██ █████   
+██   ██ ██      ██       ███    ██    ██ ██  ██ ██ ██   ██ ██  ██ ██ ██   ██ ██   ██ ██   ██ ██ ██      
+██   ██ ███████ ███████ ███████  ██████  ██   ████ ██   ██ ██   ████ ██   ██ ██████  ██   ██ ██ ██      
 </pre>
+</div>
+
+  <p>
+    <img src="https://img.shields.io/github/followers/alezunanadhif?label=Followers&logo=Github&style=for-the-badge&color=blue" alt="Followers" />
+  </p>
+</div>
+
+
+### About Me
+
+- 🛡️ Engineering Student focusing on **cyber security & it infrastructure** at **CEP-CCIT FTUI**.
+- ⚙️ Currently deep-diving into **Network Security, Systems Administration (AD, GPO, virtualization), and technical security analysis**.
+- 🚀 Actively looking for hands-on opportunities in **Cybersecurity, Sysadmin, and Technical operations**.
+
+---
+
+### Tools & Technologies
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Active Directory" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" alt="VirtualBox" />
+</div>
