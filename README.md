@@ -1,18 +1,15 @@
 <div align="center">
 <img src="https://github.com/vimalverma558/vimalverma558/blob/v2/img/hello.gif" width="20%">
 <div align="center">
-<pre>
 ░█████╗░██╗░░░░░███████╗███████╗██╗░░░██╗███╗░░██╗░█████╗░██████╗░██╗░░██╗██╗███████╗
 ██╔══██╗██║░░░░░██╔════╝╚════██║██║░░░██║████╗░██║██╔══██╗██╔══██╗██║░░██║██║██╔════╝
 ███████║██║░░░░░█████╗░░░░███╔═╝██║░░░██║██╔██╗██║███████║██║░░██║███████║██║█████╗░░
 ██╔══██║██║░░░░░██╔══╝░░██╔══╝░░██║░░░██║██║╚████║██╔══██║██║░░██║██╔══██║██║██╔══╝░░
 ██║░░██║███████╗███████╗███████╗╚██████╔╝██║░╚███║██║░░██║██████╔╝██║░░██║██║██║░░░░░
 ╚═╝░░╚═╝╚══════╝╚══════╝╚══════╝░╚═════╝░╚═╝░░╚══╝╚═╝░░╚═╝╚═════╝░╚═╝░░╚═╝╚═╝╚═╝░░░░░
-</pre>
 </div>
-
   <p>
-    <img src="https://img.shields.io/github/followers/alezunanadhif?label=Followers&logo=Github&style=for-the-badge&color=blue" alt="Followers" />
+    <img src="https://img.shields.io/github/followers/alezunadhif?label=Followers&logo=Github&style=for-the-badge&color=blue" alt="Followers" />
   </p>
 </div>
 
