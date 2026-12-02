@@ -16,7 +16,7 @@
 
 ### About Me
 
-- 🛡️ Engineering Student focusing on **Cybersecurity & IT Infrastructure** at **Professional Program at Faculty of Engineering, Universitas Indonesia**.
+- 🛡️ Engineering Student focusing on **Cybersecurity & IT Infrastructure** at **Professional Program, Faculty of Engineering, Universitas Indonesia**.
 - ⚙️ Currently deep-diving into **Network Security, Systems Administration (AD, GPO, Virtualization), and Technical Security Analysis**.
 - 🚀 Actively looking for hands-on opportunities in **Cybersecurity, Sysadmin, and Technical operations**.
 
